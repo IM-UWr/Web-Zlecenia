@@ -1,4 +1,4 @@
-# Zlecenie 71 (5.12.2026): Pages CMS 3.0 — pełny przegląd i naprawa konfiguracji formularzy (tylko CMS)
+# Zlecenie 71 (5.12.2026): Pages CMS 3.0 — pełny przegląd i naprawa konfiguracji formularzy (tylko CMS) — WYKONANE
 
 **Skąd to zlecenie.** Ok. 1.12.2026 darmowa wersja online Pages CMS (`app.pagescms.org`) przeszła na wersję 3.0, przepisaną od nowa. Wieczorem 5.12 redaktorzy zgłosili, że nie mogą edytować. W Nauce CMS pokazuje „Configuration: Invalid”, pusty panel i podkreśla na czerwono całe sekcje. Treści i strona są nietknięte; zepsuło się tylko odczytywanie naszych plików `.pages.yml` przez nową wersję.
 

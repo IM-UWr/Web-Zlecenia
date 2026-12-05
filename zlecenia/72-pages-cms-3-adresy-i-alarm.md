@@ -1,4 +1,4 @@
-# Zlecenie 72 (5.12.2026): Pages CMS 3.0 — nowe adresy (mapa, Podgląd, README) i alarm „Kontrola CMS”
+# Zlecenie 72 (5.12.2026): Pages CMS 3.0 — nowe adresy (mapa, Podgląd, README) i alarm „Kontrola CMS” — WYKONANE
 
 *Przenumerowane 5.12, ok. 21:00 (wcześniej 71). Konfiguracje formularzy przeszły do zlecenia 71 („Pages CMS 3.0 — pełny przegląd i naprawa konfiguracji formularzy”), które idzie najpierw.*
 

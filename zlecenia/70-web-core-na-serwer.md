@@ -1,4 +1,4 @@
-# Zlecenie 70 (5.12.2026): Web-Core na serwer UWr — budowa na gałąź `serwer`, lustro na GitHub Pages, skrypt aktualizacji, strażnik
+# Zlecenie 70 (5.12.2026): Web-Core na serwer UWr — budowa na gałąź `serwer`, lustro na GitHub Pages, skrypt aktualizacji, strażnik — WYKONANE
 
 *Wersja 2 (5.12, 13:25): dodane lustro na GitHub Pages, niewidoczne dla Google (decyzja właściciela 13:21, punkt A8). Zmienia ustalenie z 23.11 „bez GitHub Pages”.*
 
