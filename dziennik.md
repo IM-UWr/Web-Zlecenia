@@ -1689,3 +1689,19 @@ Kryteria odbioru:
 - archiwum referatów wypchnięte do repozytoriów treści (tylko nowe pliki, 1301 referatów, 218 plików, sprawdz_pola_cms 0 problemów) — spełnione;
 - Podgląd przebudowany i sprawdzony — spełnione (build 45086345054; Geometria: 238 minionych, 2 lata rozwinięte, 12 zwiniętych, spis bez lat).
 Uwaga: worktree Web-Core-67 i gałąź zlecenie-67 usunięte; folder Web-Core-67-robocze (paczka, klony repozytoriów treści) zostawiony do decyzji właściciela.
+
+## pages-cms-3-konfiguracje-formularzy (zlecenie 71) — 2026-12-05 21:50
+Status: zrobione, wypchnięte (zgoda właściciela 5.12: „przy wszystkich trzech zleceniach (…) wypychaj sam, gdy dane zlecenie spełnia swoje kryteria odbioru”).
+Zlecenie: zlecenia/71-pages-cms-3-konfiguracje-formularzy.md. Raport: raporty/RAPORT-ZLECENIE-71.md.
+Commity (po jednym na repozytorium, tylko .pages.yml, bez force-push, przed pushem pull --rebase): Web-Instytut fe995955, Web-Nauka 20fb7158, Web-Pracownicy 28ac70c7.
+Kryteria odbioru:
+- inwentarz 22 repozytoriów (17 z tresci.json + 5 Web-Spec-*) z SHA, formularzami, media, settings; lista błędów przed poprawkami (23 błędy, 3 ostrzeżenia w 3 plikach) — spełnione;
+- tabela C (48 ustawień: 38 „działa tak samo”, reszta z poprawką albo pytaniem) — spełnione;
+- cykl odczyt–zapis w kodzie 3.0.1 dla każdego formularza, wszystkie pliki (3502), z merge i bez — spełnione;
+- walidator 3.0.1 i main (ten sam commit ece5549): 0 błędów, 0 ostrzeżeń w 22 plikach — spełnione;
+- porównanie znaczeniowe: 3 różnice, wszystkie zamierzone — spełnione;
+- w repozytoriach treści tylko .pages.yml, jeden commit na repozytorium — spełnione;
+- sprawdz_pola_cms 0 problemów przed i po; budowa Podglądu przed i po, dist identyczny poza znacznikami czasu; Podgląd po pushu 47566470943 success — spełnione;
+- lista kontrolna F6 (22 wiersze, linki app.pagescms.org, Collaborators w Web-Aktualnosci) — spełnione; wynik klikania po stronie właściciela.
+Do decyzji właściciela (pytania w raporcie): zapis Menu w CMS wywraca budowę (pusta lista linki; tak samo w 2.x; poprawka 1 linii w Web-Core), sortowanie kliknięciem tylko po kolumnie z sort: [X], zablokowane zapisy (obrony z linkami do archiwum, 5 aktualności i 3 nagrody z plikami z innej biblioteki, 130 referatów bez godziny), nazwy nowych plików z „ł”, okno konfliktu nazw w Media.
+Odstępstwa: settings.content.merge nie włączone (bez niego dane strony bez zmian poza Menu; z nim więcej zmian). Część C zrobił agent pomocniczy; sporne miejsce (2.x nie czytał view.sort) sprawdzone w kodzie 2.1.8.
