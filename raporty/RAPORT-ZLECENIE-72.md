@@ -77,6 +77,7 @@ Szukałem `app.pagescms.org/`, po którym nie ma `github/`:
 - **Web-Core** (pliki w repozytorium, bez `node_modules`, `dist`, `.tresci`): stare linki były tylko w `podglad.ts`, `bledy_budowy.py` i testach (punkt 2). `dok/start-strony.md` po zleceniu 70 nie ma linków do CMS. W README (sekcja „Dla redaktorów”) poprawiłem logowanie: redaktor „Continue with email” i adres z zaproszenia (konto GitHub niepotrzebne), administrator „Continue with GitHub”, a gdy link nie działa, wejście przez app.pagescms.org. Do tego nowy format adresu repozytorium z przykładem i zdanie o „Could not start the app” (Ctrl+F5 albo okno prywatne).
 - **Web-Podglad:** żadnej wzmianki o Pages CMS.
 - **17 repozytoriów treści:** żaden README nie miał linku z `/` po `app.pagescms.org`. Wszystkie 17 (nie 10) miały jednak w linii 5 stary opis logowania („konto GitHub albo link z zaproszenia e-mailowego”). Poprawiłem go we wszystkich 17. Linia 5 ma teraz bezpośredni link `https://app.pagescms.org/github/IM-UWr/<to repozytorium>/main` i logowanie jak w mapie. Pozostałych plików nie ruszałem.
+- **Poza listą `tresci.json`:** 5 repozytoriów `Web-Spec-*` (nie zasilają strony, raport 71) też nie ma linków w starym formacie, ale ich README ma w linii 5 ten sam stary opis logowania. Nie zmieniałem ich, bo zlecenie obejmuje 17 repozytoriów treści (pytanie 2).
 - **Po zmianach:** 0 wystąpień w Web-Core (łącznie z nowymi plikami), Web-Podglad, README repozytoriów treści i PDF-ie mapy. Historia w Web-Zlecenia bez zmian.
 
 ## 4. Konfiguracje formularzy
@@ -133,3 +134,4 @@ Walidator z punktu 5A na `.pages.yml` z `main` (po zleceniu 71): 17 repozytorió
 
 ## Pytania
 1. **README repozytoriów treści, akapit „Uwaga”:** zdanie „Wpis jest widoczny na stronie od razu po zapisaniu (nie ma wersji roboczych)” jest nieaktualne od zleceń 33 i 48, bo jest przełącznik „Opublikowane”. Zlecenie pozwalało zmienić tylko linki i logowanie, więc go nie ruszałem. Poprawić je przy okazji?
+2. **README 5 repozytoriów `Web-Spec-*`** (Aktuarialno-Finansowa, Analiza-Danych, Nauczycielska, Stosowana, Teoretyczna): poprawić linię 5 tak jak w 17 repozytoriach treści (link `/github/IM-UWr/<repo>/main` i logowanie jak w mapie)? Gdy zapadnie decyzja, zajmie to kilka minut.
