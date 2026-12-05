@@ -1724,3 +1724,19 @@ Kryteria odbioru:
 Do decyzji właściciela (pytania w raporcie): co pomija skrot-tresci (DTSTAMP, wygenerowano, pagefind/), gałąź serwer w Web-Core (git fetch pobiera ok. 240 MB) czy osobne repozytorium, zapas cotygodniowy dla serwer.yml i straznik-serwera.yml, uprawnienie Actions aplikacji dla Web-Podglad (stare ostrzeżenie).
 Do zrobienia przez właściciela: lista kontrolna w raporcie (lustro, wysłanie skryptu i instrukcji adminom, po instalacji STRAZNIK=tak, maile o awarii, Apps Script powiadomień — dziś nieuruchomiony).
 Odstępstwa: strażnik traktuje wersję nowszą niż na gałęzi jako uwagę (lustro po budowie bez zmian); lustro bez sitemap.xml.
+
+## pages-cms-3-adresy-i-alarm (zlecenie 72) — 2026-12-05 23:35
+Status: zrobione, wypchnięte (zgoda właściciela 5.12: „przy wszystkich trzech zleceniach (…) wypychaj sam, gdy dane zlecenie spełnia swoje kryteria odbioru”).
+Zlecenie: zlecenia/72-pages-cms-3-adresy-i-alarm.md. Raport: raporty/RAPORT-ZLECENIE-72.md.
+Commity Web-Core (od origin/main 165bd5a1, przed pushem pull --rebase, bez force-push): 7608c9a6 (łatka mapy, git am), 9945d6a3 (PDF mapy z Windowsa), d11c6791 (Podgląd, bledy_budowy.py, testy, README, kontrola-cms.yml, skrypty/kontrola-cms/, dok/pagescms-wersja.txt, przekaźnik), d9a73b49 (zdanie w podpowiedzi alarmu).
+Repozytoria treści, tylko README.md (linia 5: link /github/IM-UWr/<repo>/main, logowanie jak w mapie): Web-Aktualnosci c1935734, Web-Instytut 13bdf829, Web-Nauka 7a81ab3a, Web-Popularyzacja ef95eef9, Web-Pracownicy fc74c94e, Web-Sem-Analiza-Harmoniczna 41389a56, Web-Sem-Dydaktyka 1ee5a4f0, Web-Sem-Dyskretna-Analiza-Harmoniczna 560816e6, Web-Sem-Geometria 6fa921d7, Web-Sem-Prawdopodobienstwo deac21c1, Web-Sem-Rownania-Rozniczkowe 164f7136, Web-Sem-Statystyka dddc9af0, Web-Sem-Teoria-Modeli 014f9aa0, Web-Sem-Topologia e4c98ccc, Web-Studia 6af88e13, Web-Tutornia ed99406d, Web-Ustawienia da9de54d.
+Trasa edycji wpisu w Pages CMS 3.0.1 (= main, ece5549): …/collection/<nazwa>/entry/<ścieżka ze zwykłymi „/”> (splat; …/edit/… tylko przekierowuje), formularz pliku …/file/<nazwa>; bez sesji /sign-in?redirect=<ścieżka>.
+Kryteria odbioru:
+- mapa: PDF 2 strony (Edge, Segoe UI), 17 linków /github/IM-UWr/<repo>/main, bez starego formatu — spełnione;
+- formularzWCms w nowym formacie; test-stanu-budowy.mjs 81 OK, 0 problemów (selektor etykiety referatu h3/h4, bo referat testowy jest już miniony); 3 rodzaje linków bez logowania → /sign-in?redirect=… — spełnione;
+- zero app.pagescms.org/ bez github/ w Web-Core, Web-Podglad i 17 repozytoriach treści (README wszystkich 17 miały stary opis logowania, poprawione) — spełnione;
+- walidator 3.0.1 i main: 17 × .pages.yml, 0 błędów, 0 ostrzeżeń — spełnione;
+- kontrola-cms.yml w przekaźniku (active, enable 204); test alarmu: przebieg 47575483906 z zepsutym wejściem → zgłoszenie #8 z oboma problemami, przebieg 47575668093 → zielony, #8 zamknięte samo; dok/pagescms-wersja.txt = 3.0.1 — spełnione;
+- raport: walidacja (klon + pnpm + nasz test .mjs ich vitestem), trasa, 3 linki — spełnione.
+Do decyzji właściciela (pytanie w raporcie): poprawić w README repozytoriów treści nieaktualne „nie ma wersji roboczych”.
+Do zrobienia przez właściciela: 3 linki po zalogowaniu, zakładka Collaborators, ustawienie maili o nieudanych przebiegach.
