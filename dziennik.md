@@ -1705,3 +1705,22 @@ Kryteria odbioru:
 - lista kontrolna F6 (22 wiersze, linki app.pagescms.org, Collaborators w Web-Aktualnosci) — spełnione; wynik klikania po stronie właściciela.
 Do decyzji właściciela (pytania w raporcie): zapis Menu w CMS wywraca budowę (pusta lista linki; tak samo w 2.x; poprawka 1 linii w Web-Core), sortowanie kliknięciem tylko po kolumnie z sort: [X], zablokowane zapisy (obrony z linkami do archiwum, 5 aktualności i 3 nagrody z plikami z innej biblioteki, 130 referatów bez godziny), nazwy nowych plików z „ł”, okno konfliktu nazw w Media.
 Odstępstwa: settings.content.merge nie włączone (bez niego dane strony bez zmian poza Menu; z nim więcej zmian). Część C zrobił agent pomocniczy; sporne miejsce (2.x nie czytał view.sort) sprawdzone w kodzie 2.1.8.
+
+## web-core-na-serwer (zlecenie 70) — 2026-12-05 23:05
+Status: zrobione, wypchnięte (zgoda właściciela 5.12: „przy wszystkich trzech zleceniach (…) wypychaj sam, gdy dane zlecenie spełnia swoje kryteria odbioru”).
+Zlecenie: zlecenia/70-web-core-na-serwer.md. Raport: raporty/RAPORT-ZLECENIE-70.md.
+Commity Web-Core (bez force-push, przed pushem pull --rebase): 7177620f (całe zlecenie), fe8a8f98 (YAML strażnika, shellcheck 0.11), 165bd5a1 (skrot-tresci bez indeksu Pagefind).
+Zmienne repozytorium ustawione przez gh przed pushem (zgoda właściciela): ADRES_STRONY=https://dev.math.uni.wroc.pl, INDEKSOWANIE=nie, STRAZNIK=nie.
+Kryteria odbioru:
+- serwer.yml: strona publiczna na gałęzi serwer (wersja 3.1, 7748 plików, wersja.txt, pliki.sha256), ok. 5 min od pusha; seria trzech sygnałów tresc-zmieniona → jedna budowa — spełnione;
+- budowa bez zmian nie tworzy commita na serwer (ręcznie i po sygnałach: „Strona bez zmian”) — spełnione po poprawkach E3 (kolejność wpisów) i E4 (indeks Pagefind);
+- deploy.yml usunięty, przekaźnik włącza serwer.yml i straznik-serwera.yml — spełnione;
+- lustro im-uwr.github.io/Web-Core: ta sama strona, noindex na każdej stronie, canonical na dev, bez sitemap — spełnione;
+- noindex/robots według INDEKSOWANIE; Podgląd przed i po: różnice tylko robots.txt, E1, E2 i kolejność równoczesnych wpisów (E3) — spełnione;
+- test-skryptu-serwera zielony (shellcheck, 92/92) i przebieg na prawdziwej gałęzi serwer 10/10 — spełnione;
+- strażnik: wyłączony → notka; adres bez odpowiedzi → błąd i zgłoszenie #7 (plus komentarz); lustro → #7 zamknięte — spełnione;
+- część D: 955 stron, 0 zepsutych linków (Core i lustro), 0 Web-Podglad/Web-Core, 955/955 stron jak w Podglądzie poza różnicami z założenia, paczka 260 MB, zrzuty i Apache — spełnione;
+- E1 mailto i test — spełnione; brak danych dostępowych — spełnione; instrukcja dla adminów gotowa — spełnione.
+Do decyzji właściciela (pytania w raporcie): co pomija skrot-tresci (DTSTAMP, wygenerowano, pagefind/), gałąź serwer w Web-Core (git fetch pobiera ok. 240 MB) czy osobne repozytorium, zapas cotygodniowy dla serwer.yml i straznik-serwera.yml, uprawnienie Actions aplikacji dla Web-Podglad (stare ostrzeżenie).
+Do zrobienia przez właściciela: lista kontrolna w raporcie (lustro, wysłanie skryptu i instrukcji adminom, po instalacji STRAZNIK=tak, maile o awarii, Apps Script powiadomień — dziś nieuruchomiony).
+Odstępstwa: strażnik traktuje wersję nowszą niż na gałęzi jako uwagę (lustro po budowie bez zmian); lustro bez sitemap.xml.
