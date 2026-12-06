@@ -1750,4 +1750,5 @@ Sprawdzenie: nawigacja.json bez "linki": [] — bez poprawki budowa pada (Cannot
 Status: zapis potwierdzenia, bez zmian w kodzie.
 Właściciel 6.12 potwierdził punkty 1–3 listy „na dziś”: Pages CMS (3 linki po zalogowaniu otwierają formularz, Collaborators, „Configuration” bez „Invalid”), wiadomość do redaktorów o nowych adresach, lustro im-uwr.github.io/Web-Core.
 Zmienione pliki: raporty/RAPORT-ZLECENIE-70.md (lustro odhaczone), raporty/RAPORT-ZLECENIE-71.md i raporty/RAPORT-ZLECENIE-72.md (adnotacja o potwierdzeniu).
-Zostaje u właściciela: maile o nieudanych przebiegach (GitHub → Notifications → Actions), skrypt i instrukcja dla adminów UWr, po instalacji STRAZNIK=tak i ręczny przebieg strażnika, Apps Script powiadomień, pytania z raportów 70–72.
+Później tego dnia także punkt 4: maile o nieudanych przebiegach (GitHub → Notifications → Actions) ustawione (raport 70 odhaczony, raport 72 adnotacja).
+Zostaje u właściciela: skrypt i instrukcja dla adminów UWr, po instalacji STRAZNIK=tak i ręczny przebieg strażnika, Apps Script powiadomień, pytania z raportów 70–72.
