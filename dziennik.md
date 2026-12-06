@@ -1740,3 +1740,8 @@ Kryteria odbioru:
 - raport: walidacja (klon + pnpm + nasz test .mjs ich vitestem), trasa, 3 linki — spełnione.
 Do decyzji właściciela (pytanie w raporcie): poprawić w README repozytoriów treści nieaktualne „nie ma wersji roboczych”.
 Do zrobienia przez właściciela: 3 linki po zalogowaniu, zakładka Collaborators, ustawienie maili o nieudanych przebiegach.
+
+## menu-bez-pustej-listy (zlecenie 71, pytanie 1) — 2026-12-06 12:45
+Status: zrobione, wypchnięte (decyzja właściciela 6.12: „Tak, dołącz”).
+Web-Core f90f2892: src/lib/menu.ts, menuGlowne() — grupa bez „linki” (Pages CMS 3.0 usuwa przy zapisie Menu pustą listę grupy „Studia”) daje pustą listę zamiast błędu budowy.
+Sprawdzenie: nawigacja.json bez "linki": [] — bez poprawki budowa pada (Cannot read properties of undefined (reading 'filter')), z poprawką 955 stron, kierunki w menu Studiów; astro check 0 błędów. Raport 71 uzupełniony (pytanie 1, lista kontrolna: Menu można zapisywać).

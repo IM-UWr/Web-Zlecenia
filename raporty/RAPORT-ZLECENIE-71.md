@@ -398,7 +398,7 @@ W każdym repozytorium najpierw sprawdź, czy na stronie „Configuration” nie
 | [Web-Spec-Teoretyczna](https://app.pagescms.org/github/IM-UWr/Web-Spec-Teoretyczna/main) | jak wyżej | brak | Baner i kafelek → Kierunek | jak wyżej |
 | [Web-Studia](https://app.pagescms.org/github/IM-UWr/Web-Studia/main) | Kierunki: nazwa rosnąco (bez zmian) | Specjalności → Opiekunowie › Osoba | Specjalności → Zakład | Rok akademicki: commit tylko z formatowaniem |
 | [Web-Tutornia](https://app.pagescms.org/github/IM-UWr/Web-Tutornia/main) | brak list | brak | Tutornia → Prawy pasek | Tutornia: commit tylko z formatowaniem |
-| [Web-Ustawienia](https://app.pagescms.org/github/IM-UWr/Web-Ustawienia/main) | brak list | brak | Strona główna i kontakt → Tło strony | Skróty: commit z `"pozycja": false` w kafelkach. **Menu (nawigacja) na razie nie zapisuj** (pytanie 1) |
+| [Web-Ustawienia](https://app.pagescms.org/github/IM-UWr/Web-Ustawienia/main) | brak list | brak | Strona główna i kontakt → Tło strony | Skróty: commit z `"pozycja": false` w kafelkach. Menu (nawigacja): od 6.12 można zapisywać (poprawka `f90f2892`, pytanie 1) |
 
 **Zakładka „Collaborators”** (zaproszenia redaktorów w 3.0): [Web-Aktualnosci → Collaborators](https://app.pagescms.org/github/IM-UWr/Web-Aktualnosci/main/collaborators). Sprawdź, czy lista zaproszonych redaktorów jest taka jak w 2.x.
 
@@ -406,6 +406,7 @@ W każdym repozytorium najpierw sprawdź, czy na stronie „Configuration” nie
 1. **Menu (Web-Ustawienia → Nawigacja) wywraca budowę po zapisie w CMS.** Zapis usuwa pustą listę `"linki": []` z grupy „Studia”, a `src/lib/menu.ts` zakłada, że lista jest. Według kodu 2.1.8 tak samo było w 2.x. Do czasu poprawki nie zapisuj Menu w CMS (formularz jest tylko dla właściciela). Jeśli zapis się zdarzy, budowa Podglądu i strony stanie, a strona zostanie w ostatniej dobrej wersji.
    - Propozycja: jedna linia w Web-Core, `g.linki ?? []` w `menuGlowne()`. Sprawdziłem ją lokalnie: z nią budowa B przechodzi.
    - To zmiana kodu Web-Core, więc poza zakresem 71. Mogę ją dołączyć osobnym commitem do zlecenia 70 albo 72. Decyzja?
+   - **Decyzja właściciela 6.12: „Tak, dołącz”.** Zrobione w Web-Core `f90f2892` (`src/lib/menu.ts`: brak `linki` w grupie = pusta lista). Sprawdzone lokalnie: z Menu bez `"linki": []` budowa bez poprawki pada („Cannot read properties of undefined (reading 'filter')”), z poprawką przechodzi (955 stron, kierunki w menu Studiów); `astro check` 0 błędów. Menu można już zapisywać w CMS.
 2. **Sortowanie kliknięciem w kolumnę.** W 3.0 `sort: [X]` oznacza, że redaktor może sortować listę tylko po kolumnie X. W 2.x mógł po każdej kolumnie, bo 2.x `sort` nie czytał. Dotyczy 7 poprawionych list i Konferencji (tam ten zapis był już wcześniej). Można przywrócić zachowanie z 2.x, nie zmieniając kolejności początkowej, na dwa sposoby:
    - (a) usunąć `sort:` i zostawić samo `view.default`; wtedy wszystkie kolumny są sortowalne. To propozycja agenta z punktu C.
    - (b) wpisać do `sort` wszystkie kolumny listy.
