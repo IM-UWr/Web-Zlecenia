@@ -402,6 +402,8 @@ W każdym repozytorium najpierw sprawdź, czy na stronie „Configuration” nie
 
 **Zakładka „Collaborators”** (zaproszenia redaktorów w 3.0): [Web-Aktualnosci → Collaborators](https://app.pagescms.org/github/IM-UWr/Web-Aktualnosci/main/collaborators). Sprawdź, czy lista zaproszonych redaktorów jest taka jak w 2.x.
 
+**Potwierdzone przez właściciela 6.12:** „Configuration” bez „Invalid” w sprawdzonych repozytoriach, formularze otwierają się, Collaborators w porządku.
+
 ## Pytania do właściciela
 1. **Menu (Web-Ustawienia → Nawigacja) wywraca budowę po zapisie w CMS.** Zapis usuwa pustą listę `"linki": []` z grupy „Studia”, a `src/lib/menu.ts` zakłada, że lista jest. Według kodu 2.1.8 tak samo było w 2.x. Do czasu poprawki nie zapisuj Menu w CMS (formularz jest tylko dla właściciela). Jeśli zapis się zdarzy, budowa Podglądu i strony stanie, a strona zostanie w ostatniej dobrej wersji.
    - Propozycja: jedna linia w Web-Core, `g.linki ?? []` w `menuGlowne()`. Sprawdziłem ją lokalnie: z nią budowa B przechodzi.

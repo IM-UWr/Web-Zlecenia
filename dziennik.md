@@ -1745,3 +1745,9 @@ Do zrobienia przez właściciela: 3 linki po zalogowaniu, zakładka Collaborator
 Status: zrobione, wypchnięte (decyzja właściciela 6.12: „Tak, dołącz”).
 Web-Core f90f2892: src/lib/menu.ts, menuGlowne() — grupa bez „linki” (Pages CMS 3.0 usuwa przy zapisie Menu pustą listę grupy „Studia”) daje pustą listę zamiast błędu budowy.
 Sprawdzenie: nawigacja.json bez "linki": [] — bez poprawki budowa pada (Cannot read properties of undefined (reading 'filter')), z poprawką 955 stron, kierunki w menu Studiów; astro check 0 błędów. Raport 71 uzupełniony (pytanie 1, lista kontrolna: Menu można zapisywać).
+
+## potwierdzenie-wlasciciela (zlecenia 70–72) — 2026-12-06 15:40
+Status: zapis potwierdzenia, bez zmian w kodzie.
+Właściciel 6.12 potwierdził punkty 1–3 listy „na dziś”: Pages CMS (3 linki po zalogowaniu otwierają formularz, Collaborators, „Configuration” bez „Invalid”), wiadomość do redaktorów o nowych adresach, lustro im-uwr.github.io/Web-Core.
+Zmienione pliki: raporty/RAPORT-ZLECENIE-70.md (lustro odhaczone), raporty/RAPORT-ZLECENIE-71.md i raporty/RAPORT-ZLECENIE-72.md (adnotacja o potwierdzeniu).
+Zostaje u właściciela: maile o nieudanych przebiegach (GitHub → Notifications → Actions), skrypt i instrukcja dla adminów UWr, po instalacji STRAZNIK=tak i ręczny przebieg strażnika, Apps Script powiadomień, pytania z raportów 70–72.

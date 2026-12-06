@@ -72,6 +72,8 @@ Po kliknięciu i zalogowaniu ma się otworzyć formularz tego wpisu (nie lista i
 2. formularz jednego pliku (opis seminarium): <https://app.pagescms.org/github/IM-UWr/Web-Sem-Prawdopodobienstwo/main/file/seminarium>
 3. referat seminarium: <https://app.pagescms.org/github/IM-UWr/Web-Sem-Statystyka/main/collection/referaty/entry/src/content/referaty/statystyka/2026-11-17-wu.md>
 
+**Potwierdzone przez właściciela 6.12:** 3 linki po zalogowaniu, zakładka Collaborators i „Configuration” bez „Invalid” działają.
+
 ## 3. Pozostałe stare linki
 Szukałem `app.pagescms.org/`, po którym nie ma `github/`:
 - **Web-Core** (pliki w repozytorium, bez `node_modules`, `dist`, `.tresci`): stare linki były tylko w `podglad.ts`, `bledy_budowy.py` i testach (punkt 2). `dok/start-strony.md` po zleceniu 70 nie ma linków do CMS. W README (sekcja „Dla redaktorów”) poprawiłem logowanie: redaktor „Continue with email” i adres z zaproszenia (konto GitHub niepotrzebne), administrator „Continue with GitHub”, a gdy link nie działa, wejście przez app.pagescms.org. Do tego nowy format adresu repozytorium z przykładem i zdanie o „Could not start the app” (Ctrl+F5 albo okno prywatne).
@@ -127,7 +129,7 @@ Walidator z punktu 5A na `.pages.yml` z `main` (po zleceniu 71): 17 repozytorió
 
 ## Uwagi dla właściciela
 - **„Could not start the app”** u kogoś z redaktorów oznacza zwykle stare pliki Pages CMS w pamięci przeglądarki. Pomaga Ctrl+F5 albo okno prywatne. To samo zdanie jest teraz w README Web-Core.
-- **Zaproszenia redaktorów** powinny były przejść do 3.0 same, ale tego nie da się sprawdzić bez logowania. Sprawdź zakładkę Collaborators w jednym repozytorium: <https://app.pagescms.org/github/IM-UWr/Web-Aktualnosci/main/collaborators>.
+- **Zaproszenia redaktorów** powinny były przejść do 3.0 same, ale tego nie da się sprawdzić bez logowania. Sprawdź zakładkę Collaborators w jednym repozytorium: <https://app.pagescms.org/github/IM-UWr/Web-Aktualnosci/main/collaborators>. Sprawdzone przez właściciela 6.12: w porządku.
 - **Maile z alarmu** przychodzą do osoby, która ostatnio zmieniła harmonogram w `kontrola-cms.yml`, czyli do konta, z którego był push (konto właściciela), przy ustawieniu GitHub → Settings → Notifications → Actions → „Only notify for failed workflows” (jak przy strażniku, raport 70, punkt 5). Niezależnie od maila jest zgłoszenie „Alarm: Pages CMS” w [Issues Web-Core](https://github.com/IM-UWr/Web-Core/issues?q=label%3Acms-alarm).
 - **Przy nowym wydaniu Pages CMS** przyjdzie zgłoszenie `cms-wersja`. Po przejrzeniu zmian wpisz numer w `dok/pagescms-wersja.txt` (albo poproś o to Code).
 - **Druga sesja w głównym folderze Web-Core** ma niezatwierdzone zmiany w `skrypty/bledy_budowy.py` (inne miejsca pliku niż moje) i nowy test `skrypty/test_bledy_budowy.py` z przykładowym adresem CMS w starym formacie (test sprawdza tylko początek adresu, więc przejdzie). Przy jej commicie warto zrobić rebase na `d11c6791` i poprawić przykład na nowy format.
