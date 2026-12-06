@@ -1752,3 +1752,8 @@ Właściciel 6.12 potwierdził punkty 1–3 listy „na dziś”: Pages CMS (3 l
 Zmienione pliki: raporty/RAPORT-ZLECENIE-70.md (lustro odhaczone), raporty/RAPORT-ZLECENIE-71.md i raporty/RAPORT-ZLECENIE-72.md (adnotacja o potwierdzeniu).
 Później tego dnia także punkt 4: maile o nieudanych przebiegach (GitHub → Notifications → Actions) ustawione (raport 70 odhaczony, raport 72 adnotacja).
 Zostaje u właściciela: skrypt i instrukcja dla adminów UWr, po instalacji STRAZNIK=tak i ręczny przebieg strażnika, Apps Script powiadomień, pytania z raportów 70–72.
+
+## ww-sylwetki-tylko-na-podgladzie — 2026-12-06 16:00
+Status: zrobione, wypchnięte (polecenie właściciela 6.12: „wszystkie sylwetki w warto wiedzieć oprócz 4 patronów zostaw tylko na podglądzie (przełącz przełącznik)”).
+Web-Instytut 156f815: src/content/warto_wiedziec/sylwetki/*.md, opublikowany: false w 14 sylwetkach (Hulanicki, Krzywicki, Ryll-Nardzewski, Mycielski, Perkal, Urbanik, Tabisz, Bożejko, Biler, Duda, Hartman, Rolski, Wolibner, Narkiewicz). Opublikowani zostają patroni działów z src/lib/patroni.ts: Marczewski, Ślebodziński, Knaster, Steinhaus.
+Sprawdzenie: lokalna budowa publiczna (TYLKO_OPUBLIKOWANE=1, baza /, treści z main + ta zmiana) — 927 stron zamiast 955 (14 sylwetek PL i EN mniej), na liście Warto wiedzieć 4 sylwetki, 0 linków do ukrytych sylwetek (HTML, sitemap, JSON), nazwiska w tekstach zostają bez linku. Na Podglądzie wszystkie 18 z etykietą „szkic” przy ukrytych.
