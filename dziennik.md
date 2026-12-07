@@ -1771,3 +1771,10 @@ Status: zrobione w chmurze (czat claude.ai), wypchnięte (polecenie właściciel
 Web-Core 07043ad: src/views/Popularyzacja.astro, src/lib/widoki/popularyzacja.ts — bez sekcji kart „Dla kogo” pod tekstem (dublowała kafelki w „O popularyzacji”); grupa linków „Dla kogo” z menu działu zostaje.
 Web-Popularyzacja 223da55: src/data/popularyzacja.md, „W skrócie” bez punktów „Od 1991 roku” (Fundacja Matematyków Wrocławskich) i „1191 uczestników” (Marsz na Orientację 2015); zostają 4 punkty. Pole nie ma przełącznika ukrywania, więc wpisy usunięte (do przywrócenia w CMS albo z commitu).
 Sprawdzenie: astro check 0 błędów, budowa 955 stron, /popularyzacja i /en/popularyzacja bez kart i bez obu punktów; zrzuty komputer 1728 px i telefon 412 px (4 punkty „W skrócie”, na telefonie 2 × 2), bez błędów w konsoli.
+
+## okladka-zdjecie-bez-dotyku (zlecenie 74) — 2026-12-07 15:42
+Status: zrobione w chmurze (czat claude.ai), wypchnięte po „push” właściciela 7.12, 15:40: Web-Core main 0635bba.
+Zlecenie: zlecenia/74-okladka-zdjecie-bez-dotyku.md.
+Zmienione pliki: src/styles/zalozyciele-strony.css (zdjęcie okładki pointer-events: none), src/scripts/zal/przejazd.ts (wSpoczynku ponawia się przy ciągnięciu/animacji).
+Kryteria odbioru: 2–3 spełnione w Chromium (przypadek „w połowie”: przed 120 px, po 0; 13/13 sprawdzeń zachowania); 1 do sprawdzenia przez właściciela w Firefoksie na telefonie.
+Decyzja: bez odświeżania gestem na okładce (właściciel 7.12, 15:26), także w Firefoksie.
