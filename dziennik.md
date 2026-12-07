@@ -1765,3 +1765,9 @@ Zmienione pliki: src/scripts/zal/przejazd.ts (A: powrót z Szybkiego dostępu pr
 Kryteria odbioru: 3–5 spełnione (Chromium z emulacją telefonu i komputera, 13/13 sprawdzeń zachowania, astro check 0 błędów, 955 stron); 1–2 do sprawdzenia przez właściciela na telefonie z Firefoksem.
 Odstępstwa: punkt D (overscroll-behavior na okładce) wycofany decyzją właściciela 7.12, 14:34 — odświeżanie gestem zostaje.
 Uwaga: w emulacji Chromium wejście na stronę główną z przewiniętej strony czasem kończy się komunikatem „Transition was aborted … Viewport size changed” (przerwane przenikanie View Transitions). Ten sam komunikat występuje w kodzie sprzed zmiany (porównanie dwóch budów), więc nie wynika ze zlecenia.
+
+## popularyzacja-bez-dla-kogo — 2026-12-07 15:05
+Status: zrobione w chmurze (czat claude.ai), wypchnięte (polecenie właściciela 7.12: „Czy na stronie popularyzacji możesz usunąć dla kogo (dubluje wartość). W skrócie w popularyzacji wywal te 2 punkty […] Jak wszystko przejdzie to na maina i z pushem”).
+Web-Core 07043ad: src/views/Popularyzacja.astro, src/lib/widoki/popularyzacja.ts — bez sekcji kart „Dla kogo” pod tekstem (dublowała kafelki w „O popularyzacji”); grupa linków „Dla kogo” z menu działu zostaje.
+Web-Popularyzacja 223da55: src/data/popularyzacja.md, „W skrócie” bez punktów „Od 1991 roku” (Fundacja Matematyków Wrocławskich) i „1191 uczestników” (Marsz na Orientację 2015); zostają 4 punkty. Pole nie ma przełącznika ukrywania, więc wpisy usunięte (do przywrócenia w CMS albo z commitu).
+Sprawdzenie: astro check 0 błędów, budowa 955 stron, /popularyzacja i /en/popularyzacja bez kart i bez obu punktów; zrzuty komputer 1728 px i telefon 412 px (4 punkty „W skrócie”, na telefonie 2 × 2), bez błędów w konsoli.
