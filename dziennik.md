@@ -1757,3 +1757,11 @@ Zostaje u właściciela: skrypt i instrukcja dla adminów UWr, po instalacji STR
 Status: zrobione, wypchnięte (polecenie właściciela 6.12: „wszystkie sylwetki w warto wiedzieć oprócz 4 patronów zostaw tylko na podglądzie (przełącz przełącznik)”).
 Web-Instytut 156f815: src/content/warto_wiedziec/sylwetki/*.md, opublikowany: false w 14 sylwetkach (Hulanicki, Krzywicki, Ryll-Nardzewski, Mycielski, Perkal, Urbanik, Tabisz, Bożejko, Biler, Duda, Hartman, Rolski, Wolibner, Narkiewicz). Opublikowani zostają patroni działów z src/lib/patroni.ts: Marczewski, Ślebodziński, Knaster, Steinhaus.
 Sprawdzenie: lokalna budowa publiczna (TYLKO_OPUBLIKOWANE=1, baza /, treści z main + ta zmiana) — 927 stron zamiast 955 (14 sylwetek PL i EN mniej), na liście Warto wiedzieć 4 sylwetki, 0 linków do ukrytych sylwetek (HTML, sitemap, JSON), nazwiska w tekstach zostają bez linku. Na Podglądzie wszystkie 18 z etykietą „szkic” przy ukrytych.
+
+## pasek-adresu-okladka (zlecenie 73) — 2026-12-07 14:50
+Status: zrobione w chmurze (czat claude.ai), wypchnięte: Web-Core main 28319f6 (f90f289..28319f6, bez łączenia; „push” właściciela 7.12, 14:52: „na maina poproszę i niepotrzebne gałęzie usunąć”). Gałąź robocza usunięta; na GitHubie zostają main i serwer (zlecenie 70).
+Zlecenie: zlecenia/73-pasek-adresu-okladka.md. Analiza: dokument projektu claude/pasek-adresu-okladka.md.
+Zmienione pliki: src/scripts/zal/przejazd.ts (A: powrót z Szybkiego dostępu przy schowanym pasku przeglądarki zwykłym wczytaniem; B: miesci() z sondy 100dvh na telefonie, poprawka położenia po resize i pageshow).
+Kryteria odbioru: 3–5 spełnione (Chromium z emulacją telefonu i komputera, 13/13 sprawdzeń zachowania, astro check 0 błędów, 955 stron); 1–2 do sprawdzenia przez właściciela na telefonie z Firefoksem.
+Odstępstwa: punkt D (overscroll-behavior na okładce) wycofany decyzją właściciela 7.12, 14:34 — odświeżanie gestem zostaje.
+Uwaga: w emulacji Chromium wejście na stronę główną z przewiniętej strony czasem kończy się komunikatem „Transition was aborted … Viewport size changed” (przerwane przenikanie View Transitions). Ten sam komunikat występuje w kodzie sprzed zmiany (porównanie dwóch budów), więc nie wynika ze zlecenia.
