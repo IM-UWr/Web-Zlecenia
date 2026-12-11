@@ -94,3 +94,6 @@ Pracujemy w nowym folderze `C:\Users\Szymek\Documents\GitHub\IM Strona\`. Nazwa 
 
 - Zrzut 1: akapit strony Infrastruktury informatycznej „Usługi Instytutu, w tym zdalny dostęp do pracowni, są dostępne przez portal usług IM Home: im-math.pl”.
 - Zrzut 2: sekcja „Logowanie” na podstronie LabGate z wierszami „Portal IM Home — im-math.pl” i „LabGate bezpośrednio — labgate.im-math.pl”.
+
+## Uzupełnienie 3 (właściciel, 11.12.2026, po raporcie)
+Na pytanie z raportu „Dopisać ::kontakt i :::kafelek do ściągawki edytora i odświeżyć PDF?” właściciel odpowiedział: „Tak, dopisz”.

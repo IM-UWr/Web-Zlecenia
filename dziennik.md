@@ -1832,3 +1832,19 @@ Pytania do użytkownika:
 2. Ściągawka edytora (dok/sciagawka-edytora.md i PDF dla redaktorów) nie wspomina ::kontakt ani :::kafelek — dopisać i wygenerować PDF od nowa?
 3. Dependabot w Web-Core: PR #10 (akcje GitHuba, 7 aktualizacji o duże wersje) i PR #13 (npm: Astro 5 → 7, TypeScript 5 → 7, bez żadnego sprawdzenia w CI) — decyzja właściciela.
 4. zasady.md nadal podaje nieaktualną ścieżkę repozytorium — poprawić przy okazji następnego zlecenia?
+
+## 75-kontakt-ze-spisu-w-stronach, uzupełnienie 3: ściągawka edytora — 2026-12-11 16:58
+Status: zrobione, wypchnięte. Odpowiedź właściciela na pytanie 2 z wpisu zlecenia 75: „Tak, dopisz” (zapisana w zlecenia/75-kontakt-ze-spisu-w-stronach.md, Uzupełnienie 3).
+Commity: Web-Core 937bdba2. Baza: abe01817; przed pushem nie było nowych commitów na origin/main.
+Zmienione pliki:
+- Web-Core: dok/sciagawka-edytora.md, public/dla-redaktorow/Sciagawka-edytora-IM-UWr.pdf (wygenerowany skryptem skrypty/pdf-dla-redaktorow.mjs; stan z 11.12.2026, 8 stron jak przedtem).
+- Web-Zlecenia: dziennik.md, zlecenia/75-kontakt-ze-spisu-w-stronach.md.
+Co dopisano w ściągawce: przykład bloku :::kafelek (pod „Kafelki”); akapit „Kontakt ze spisu pracowników” z wstawką ::kontakt i czterema punktami (skąd dane, brak zamknięcia, osoba, która odeszła, dane spoza spisu); zdanie o opisie pola Treść w Web-Instytut, Web-Nauka i Web-Studia; kontakt na Stronie w punktach „Pola … ze spisu” i „Funkcja bez osoby”; wiersz w tabeli „Gdzie co jest”.
+Kryteria odbioru:
+- test:jawne 102/102, testy Pythona 13/13, astro check: 0 błędów (0 ostrzeżeń, 5 podpowiedzi), budowa: 953 strony, PDF w wyniku budowy identyczny z plikiem w public/. Spełnione.
+- PDF obejrzany strona po stronie (1–3 i 7–8, czyli wszystkie ze zmianami): nowe przykłady i punkty czytelne, tabela w całości, stopka z numerami stron. Spełnione.
+- Po pushu: Podgląd przebudowany (Web-Podglad, przebieg 48818107325, sukces 16:52); adres /dla-redaktorow/Sciagawka-edytora-IM-UWr.pdf podaje nowy plik, zgodny bajt w bajt z lokalnym (widoczny ok. 4 minuty po końcu przebiegu). „Strona na serwer” (przebieg 48818055838, sukces): paczka „Strona 77.1” z web-core 937bdba2 na gałęzi serwer. Spełnione.
+Odstępstwa od zlecenia i powody:
+- Skrypt PDF zapisuje też mapę CMS. Jej źródło się nie zmieniło, a nowy plik różni się tylko metadanymi, więc w commicie jest sam PDF ściągawki (mapa bez zmian).
+- Mapa CMS (dok/dla-redaktorow/mapa-cms.html) nie wymienia pól „… ze spisu”, więc nie wymagała zmiany.
+Pytania do użytkownika: z wpisu zlecenia 75 zostają pytania 1 (LabGate), 3 (Dependabot) i 4 (ścieżka w zasady.md).
