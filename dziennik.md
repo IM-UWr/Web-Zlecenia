@@ -2025,3 +2025,19 @@ Pytania do użytkownika:
 - Czy blok „Kontakt i dojazd” na /instytut ma być na telefonie ukryty, jak zakłada zlecenie? Dziś jest widoczny.
 - Czy skrypt sprawdzania układu podstron ma trafić do Web-Core (skrypty/sprawdz-uklad-podstron.mjs), np. na wzór mojego tymczasowego?
 - Do uzupełnienia w CMS: godziny trzech sekretariatów i pokój Sekretariatu Instytutu (znaczniki na Podglądzie i wiersze plakietki).
+
+## 82-kontakt-i-dojazd, uzupełnienie: odpowiedzi właściciela, skrypt sprawdzania układu podstron — 2026-12-11 21:40
+Status: zrobione, wypchnięte.
+Odpowiedzi właściciela na pytania z wpisu „82-kontakt-i-dojazd”:
+1. Link IM Home po polsku zostaje „IM Home: portal usług Instytutu ↗”. Bez zmian w Ustawieniach.
+2. Blok „Kontakt i dojazd” na /instytut na telefonie zostaje widoczny (nie ukrywać).
+3. Skrypt sprawdzania układu podstron ma trafić do Web-Core. Dodany.
+Commit: Web-Core 105ee33f. Przed pushem git fetch: zero nowych zapisów od 91d0f44c.
+Zmienione pliki: skrypty/sprawdz-uklad-podstron.mjs (nowy), README.md (Praca lokalna: jak i kiedy uruchamiać).
+Skrypt: node skrypty/sprawdz-uklad-podstron.mjs [dist] [--zapisz plik.json] [--porownaj plik.json] [--szerokosci 1440,1100] [--strony instytut/kontakt,…] [--kanal msedge]. Otwiera każdą stronę z dist w Edge (playwright-core, jak pdf-dla-redaktorow.mjs, bez nowych zależności) i notuje data-pole, data-tresc, szerokość .z-pd-tresc i poziome przewijanie. Kod wyjścia 1: węższy układ od 1440 px, poziome przewijanie, strona, która się nie otwiera, różnica względem zapisu. Adres bazowy z BASE_PATH jak w astro.config.mjs.
+Kryteria odbioru:
+- Budowa sprzed zlecenia 82 (--zapisz) i po nim (--porownaj): 952 strony, 938 podstron przy 1440 i 1100 px, 0 różnic, 0 stron w węższym układzie przy 1440 px, bez poziomego przewijania. Przy 1100 px bez pola bocznego, jak dotąd: /pracownicy, /studia/matematyka, /studia/plan-zajec (PL i EN). Spełnione.
+- Wykrywanie regresu: kopia strony z wstawionym za długim słowem daje „treść jak na telefonie” i poziome przewijanie przy 1440 i 1100 px, kod wyjścia 1. Brak strony: „nie otwiera się”, kod 1. Brak dist albo przeglądarki: kod 2. Spełnione.
+- W Git Bash adres w --strony z ukośnikiem na początku zamienia się w ścieżkę Windows. Skrypt to wykrywa i prosi o adres bez ukośnika. Spełnione.
+Odstępstwa od zlecenia i powody: brak.
+Pytania do użytkownika: brak.
