@@ -1,4 +1,6 @@
-# Zlecenie 82: strona „Kontakt i dojazd” w Instytucie (11.12.2026)
+# Zlecenie 82: strona „Kontakt i dojazd” w Instytucie (11.12.2026) — WYKONANE
+
+*Wykonał Claude Code 11.12.2026. Raport: wpis „82-kontakt-i-dojazd” w `dziennik.md`. Web-Core 91d0f44c, Web-Ustawienia 860473f, Web-Pracownicy 1d7475a (po rebase na zapis redaktora), Web-Instytut 9a26848. Do uzupełnienia w CMS: godziny trzech sekretariatów i pokój Sekretariatu Instytutu.*
 
 Masz zgodę właściciela na push na `main` w Web-Core i w repozytoriach treści z tego zlecenia (to jest słowo „push”). Pushuj dopiero, gdy wszystkie testy przejdą.
 
