@@ -482,3 +482,16 @@ Pola weszły do `.pages.yml` razem z łatkami przeglądu EN (`.przekazanie/zlece
 | Web-Aktualnosci | `aktualnosci`, lista `galeria` | **nowe** `podpis_en` „Podpis EN” (string), zaraz pod „Podpis”; strona: podpis zdjęcia w galerii na `/en` |
 | Web-Nauka | `konferencje` | **nowe** `tresc_en` „Opis EN” (code, Markdown), zaraz pod opisem (`body`); opis pola: „Opis po angielsku, w tym samym układzie co opis polski (te same linki i pliki). Puste = na stronie angielskiej pokaże się opis polski.” |
 | Web-Instytut | `ww_sylwetki`, grupa `karta` | **nowe** `obraz_zrodlo_en` „Źródło zdjęcia EN” (string, `default: ""`), pod „Źródłem zdjęcia”; opis: „Po angielsku, bez „Photo:” (strona dopisuje je sama), np. „University of Wrocław Archives”. Puste = jak po polsku (nazwiska, licencje i „Wikimedia Commons” nie wymagają tłumaczenia).” |
+
+## Zlecenie 75 (11.12.2026): Strony — osoby ze spisu pracowników jako kontakt (wstawka `::kontakt`)
+
+Schemat: `src/content.config.ts` w Web-Core (kolekcja `strony`, pole `osoby_ze_spisu`: lista ścieżek z katalogu `katalog-pracownikow`, ten sam zapis co `sekretariat.osoby_ze_spisu` we władzach). Dane osoby (funkcja, e-mail, telefon, pokój) strona bierze ze spisu pracowników przy każdej budowie.
+
+| Repozytorium | Formularz | Pole |
+|---|---|---|
+| Web-Instytut, Web-Nauka, Web-Studia | `strony` | **nowe** `osoby_ze_spisu` „Osoby ze spisu (kontakt)” (reference do `katalog-pracownikow`, `multiple: true`, `value: "{path}"`, `label: "{etykieta}"`, `search: etykieta,name`), pod „Treścią EN”; opis: „Wybierz z listy (wpisz nazwisko). Funkcję, e-mail, telefon i pokój strona weźmie ze spisu pracowników. Miejsce w tekście: ::kontakt (osobna linia w Treści); bez tej wstawki osoby się nie pokażą.” |
+| Web-Instytut, Web-Nauka, Web-Studia | `strony`, `body` i `tresc_en` | opis pola dostaje zdanie: „Wstawka ::kontakt w osobnej linii pokazuje w tym miejscu osoby wybrane w polu „Osoby ze spisu (kontakt)”, z aktualnymi danymi ze spisu pracowników.” |
+
+Zasady: wstawka `::kontakt` działa tylko w Stronach w jawnym Markdownie (PL i `tresc_en`), raz na stronę. Osoba z `pracuje: false` albo pusta lista: na Podglądzie znacznik „nie przypisano osoby — uzupełnij w CMS”, na stronie publicznej pozycja znika (reguła ze zlecenia 42 dla funkcji bieżących). Nagłówek `.pages.yml` dostaje linię „Zlecenie 75: …”. Pozostałe repozytoria treści nie mają jednocześnie kolekcji `strony` i `katalog-pracownikow`, więc pola nie dostały.
+
+Nowy blok jawnego Markdownu bez pola w CMS: `:::kafelek` (jeden wyróżniony kafelek na środku: **Tytuł**, opis, link jako przycisk). Opis w `dok/jawny-markdown.md` w Web-Core; opisy pól Treść w `.pages.yml` o nim nie wspominają.
