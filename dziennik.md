@@ -2041,3 +2041,16 @@ Kryteria odbioru:
 - W Git Bash adres w --strony z ukośnikiem na początku zamienia się w ścieżkę Windows. Skrypt to wykrywa i prosi o adres bez ukośnika. Spełnione.
 Odstępstwa od zlecenia i powody: brak.
 Pytania do użytkownika: brak.
+
+## astro-7 — przejście Web-Core na Astro 7 (gałąź praca/astro-7) — 2026-12-11 23:15
+Status: zrobione na gałęzi `praca/astro-7` (wypchnięta na prośbę właściciela), bez scalenia z `main`. Prośba z rozmowy claude.ai, bez pliku zlecenia. Praca w chmurze (Claude), na świeżych klonach.
+Commity: Web-Core `8f2e1cd` (migracja), `d1af7d2` (scalenie `main` ze zleceniem 82, zwykły merge). Web-Zlecenia `c6e8712` (zasady: push na `main` bez czekania na słowo „push”, decyzja właściciela 11.12.2026).
+Zmienione pliki: `package.json`, `package-lock.json`, `astro.config.mjs` (`markdown.processor: unified(…)`, `compressHTML: true`), `src/content.config.ts` (Zod 4 z `astro/zod`), `src/views/Grant.astro` (spacja przed przecinkiem), `src/styles/grafik.css` (akapit pod planem Tutorni). Raport: `raporty/RAPORT-ASTRO-7.md` (nowy).
+Kryteria odbioru (porównanie z Astro 5.18.2 na tych samych treściach):
+- Budowa: 925 stron publicznych i 953 Podglądu, bez błędów. Spełnione.
+- HTML: 915/925 stron z identycznym drzewem DOM, CSS identyczny znaczeniowo na wszystkich, pozostałe pliki identyczne poza datą wygenerowania. Spełnione, różnice opisane w raporcie.
+- Wygląd: 2772 zrzuty (1440, 1100, 390 px), 2736 identycznych, reszta wyjaśniona (punkty 1, 4, 6 raportu). `sprawdz-uklad-podstron.mjs --porownaj`: 0 różnic. Spełnione.
+- Skrypty: 279 kliknięć na 21 stronach w 2 oknach, 0 różnic, 0 błędów w konsoli. Spełnione.
+- Testy: `astro check` 0 błędów, `test:jawne` 123/123, `test-jawny-markdown-ui.mjs` OK, `test_adresy_plikow.py` OK. Spełnione.
+Odstępstwa i powody: `pobierz_tresci.py --lokalnie` uruchomiony w czystych klonach w chmurze, tak jak w CI (lokalnej nakładki do nadpisania tam nie było). Gałąź robocza wypchnięta na GitHuba, bo właściciel o to poprosił.
+Pytania do użytkownika: w raporcie (akceptacja punktów 1 i 4, czyszczenie spacji z punktu 5, scalenie z `main` i usunięcie gałęzi).
