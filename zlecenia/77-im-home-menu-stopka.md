@@ -44,3 +44,7 @@ Portal usług Instytutu **IM Home** (https://im-math.pl) ma być widoczny na ca�
 
 ## Uzupełnienie 1 (11.12.2026, uwaga właściciela po pierwszym pushu)
 „Dlaczego IM home w hamburgerze ma podpis. Bez podpisu” — w menu z hamburgera IM Home jest samą nazwą ze strzałką ↗, jak Rekrutacja; opis zostaje tylko w podpowiedzi (`title`), także w stopce.
+
+## Uzupełnienie 2 (11.12.2026, odpowiedzi właściciela na pytania z dziennika)
+- Etykieta nawigacji w stopce dla czytników ekranu „Linki w stopce” / „Footer links”: „Może zostać”.
+- „Popraw też zasady.md”: w `zlecenia/zasady.md` aktualny folder roboczy i gałąź zamiast `C:\Users\Szymek\…\Web-Core` i `agent-nauka-podglad`.

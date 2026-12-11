@@ -1910,3 +1910,14 @@ Odstępstwa od zlecenia i powody:
 Pytania do użytkownika:
 1. Czy etykieta nawigacji w stopce dla czytników ekranu „Linki w stopce” / „Footer links” może zostać (wcześniej „Informacje prawne” / „Legal”)?
 2. Z wpisu zlecenia 75 nadal otwarte pytanie 4: zasady.md podaje nieaktualną ścieżkę (C:\Users\Szymek\…, gałąź agent-nauka-podglad); poprawić?
+
+## 77-im-home-menu-stopka, uzupełnienie 2: zasady.md — 2026-12-11 19:10
+Status: zrobione, wypchnięte. Odpowiedzi właściciela na pytania z wpisu 77: etykieta nav w stopce „Linki w stopce” / „Footer links” zostaje (kod bez zmian); „popraw też zasady.md” (to także pytanie 4 z wpisu 75).
+Zmienione pliki: Web-Zlecenia: zlecenia/zasady.md, zlecenia/77-im-home-menu-stopka.md (Uzupełnienie 2), dziennik.md.
+Co poprawione w zasady.md:
+- „Projekt”: folder roboczy `Documents\GitHub\IM Strona\` w profilu bieżącego użytkownika (dziś C:\Users\Szymon\…), z uwagą, że w zleceniach bywa stara ścieżka C:\Users\Szymek\…; repozytoria treści obok Web-Core; krótka ścieżka ze względu na limit 260 znaków w pobierz_tresci.py; gałąź main i praca na praca/NN-nazwa. Stan wyjściowy z 8 commitami na agent-nauka-podglad opisany jako historia (znacznik archiwum/agent-nauka-podglad, sprawdzony w origin).
+- „W .przekazanie\ zmieniaj tylko dziennik.md i pola-do-cms.md” (uwaga na górze i „Czego nie robić”) uzgodnione z sekcją „Historia zleceń w repozytorium Web-Zlecenia”: dochodzą wykonane zlecenia i raporty, które i tak tam zapisujemy.
+Pozostałe reguły bez zmian.
+Kryteria odbioru: zasady.md bez ścieżki C:\Users\Szymek\…\Web-Core jako obowiązującej i bez gałęzi agent-nauka-podglad jako bieżącej (grep). Spełnione.
+Odstępstwa od zlecenia i powody: uzgodnienie reguły o .przekazanie\ (sprzeczność z sekcją „Historia zleceń…”) wykracza poza samą ścieżkę; zrobione przy okazji, bo dotyczy tego samego akapitu „Projekt / Czego nie robić”.
+Pytania do użytkownika: brak.

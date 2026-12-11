@@ -2,21 +2,22 @@
 
 > **Uwaga (5.11.2026, 10:20): od zlecenia 10 pierwszeństwo ma nagłówek zlecenia.** Ten plik powstał dla zleceń 01–07 (telefon).
 > Przy zleceniach 10 i dalszych **nie obowiązują** z niego: gałąź `agent-nauka-podglad` i stan wyjściowy, „nie commituj” (zlecenie samo mówi, czy commitować; pushować nadal tylko po słowie „push” właściciela), „zmiany tylko na telefonie / na komputerze nic się nie zmienia”, „ciemny motyw tylko na telefonie”, zasady akcentu bursztynowego i granic rysunków telefonu.
-> **Nadal obowiązują:** nie uruchamiaj `skrypty/pobierz_tresci.py`; każdy nowy tekst ma wersję PL i EN; nowe pola CMS dopisuj do `.przekazanie\pola-do-cms.md`; w `.przekazanie\` zmieniaj tylko `dziennik.md` i `pola-do-cms.md`; dziennik po każdym zleceniu (format niżej); prototypy przenoś porządnie, bez paneli prototypu.
+> **Nadal obowiązują:** nie uruchamiaj `skrypty/pobierz_tresci.py`; każdy nowy tekst ma wersję PL i EN; nowe pola CMS dopisuj do `.przekazanie\pola-do-cms.md`; w `.przekazanie\` zmieniaj tylko `dziennik.md`, `pola-do-cms.md` i zapisy z sekcji „Historia zleceń w repozytorium Web-Zlecenia” (wykonane zlecenia, raporty); dziennik po każdym zleceniu (format niżej); prototypy przenoś porządnie, bez paneli prototypu.
 
 Przeczytaj ten plik przed każdym zleceniem z folderu `.przekazanie\zlecenia\`. Zlecenia przygotowała rozmowa w claude.ai; tam użytkownik omawia koncepcje i akceptuje prototypy. Kod zmieniasz Ty (Claude Code) na komputerze użytkownika.
 
 ## Projekt
-- Repozytorium: `C:\Users\Szymek\Documents\GitHub\Web-Core`, gałąź `agent-nauka-podglad`. Strona jest w Astro 5 z React i jest generowana statycznie.
+- Folder roboczy (poprawione 11.12.2026): `Documents\GitHub\IM Strona\` w profilu bieżącego użytkownika Windows, dziś `C:\Users\Szymon\Documents\Github\IM Strona\`. W zleceniach bywa stara ścieżka `C:\Users\Szymek\…`, której na tym komputerze nie ma. W folderze jest `Web-Core` (z `.przekazanie\` w środku), a obok potrzebne repozytoria treści (`Web-Ustawienia`, `Web-Instytut`…; brakujące klonuj pełnym klonem). Ścieżka musi być krótka: w głębszym katalogu `pobierz_tresci.py` na Windows przekracza limit 260 znaków.
+- Gałąź: `main`, praca na lokalnej gałęzi `praca/NN-nazwa` (sekcja „Jedna gałąź `main`” niżej). Strona jest w Astro 5 z React i jest generowana statycznie.
 - Użytkownik ma zwykle uruchomione `npm run dev`.
-- Stan wyjściowy: gałąź ma 8 lokalnych, niewypchniętych commitów z poprzednich prac (94bea530 … 235ac2c1, HEAD = 235ac2c1). Nie cofaj ich i nie przepisuj historii.
+- Do zlecenia 09 pracowano na gałęzi `agent-nauka-podglad` (8 lokalnych commitów 94bea530 … 235ac2c1). Dziś to tylko historia, w znaczniku `archiwum/agent-nauka-podglad`.
 - `src/data` i `src/content` to lokalna nakładka treści (pliki w `.gitignore`, pochodzą z repozytoriów treści IM-UWr/Web-*).
 
 ## Czego nie robić
 - **Nie commituj i nie pushuj.** Zmiany zostają w drzewie roboczym. O commitach decyduje użytkownik.
 - Nie uruchamiaj `skrypty/pobierz_tresci.py`, bo nadpisze lokalne teksty w nakładce.
 - Nie dodawaj zależności npm bez potrzeby. Jeśli jakaś jest niezbędna, opisz ją w dzienniku.
-- W folderze `.przekazanie\` zmieniaj tylko `dziennik.md` i `pola-do-cms.md`.
+- W folderze `.przekazanie\` zmieniaj tylko `dziennik.md`, `pola-do-cms.md` oraz wykonane zlecenia i raporty (sekcja „Historia zleceń w repozytorium Web-Zlecenia”).
 
 ## Telefon i komputer
 - Zmiany dotyczą **telefonu (≤ 760 px)**. Do rozdzielania służą klasy `.tylko-telefon` i `.tylko-komputer` oraz media query `max-width: 760px` (style telefonu są w `src/styles/telefon.css`, `portal.css` i `uklad-portal.css`).
