@@ -34,6 +34,10 @@ Przeczytaj ten plik przed każdym zleceniem z folderu `.przekazanie\zlecenia\`. 
   - pole `haslo` / `haslo_en` w pliku danych strony, w nakładce `src/data` albo we front matter w `src/content`;
   - każde nowe pole dopisz do `.przekazanie\pola-do-cms.md` (plik, repozytorium treści, pole, przykład). Przy „push” rozmowa dopisze je do `.pages.yml`.
 - Obsługa braku pola: gdy `haslo` jest puste, obowiązuje reguła podana w zleceniu (np. nazwa zakładu). Bez reguły zostaje dzisiejszy wygląd.
+- **Bez średników w tekstach strony** (PL i EN; decyzja właściciela 11.12.2026, zlecenie 78). Zamiast średnika przecinek, kropka albo dwukropek. Nie dotyczy komentarzy HTML i kodu.
+- **Pierwszy akapit strony bez wyróżnienia** (11.12.2026, zlecenie 78). Opis na górze strony to zwykły akapit w wyglądzie z Web-Core, bez własnych stylów.
+- **Bez podwójnych kresek** (11.12.2026, zlecenie 78). Blok z własną dolną linią na końcu sekcji, tuż nad kreską oddzielającą sekcje, nie ma tej linii. Robi to styl `src/styles/zal-tresc.css`, a nowy blok albo lista z kreską pod każdą pozycją musi tę regułę spełniać.
+- **Bez powrotów na dole stron i bez „Następnej strony w dziale”** (11.12.2026, zlecenia 79 i 80). Powrót do strony nadrzędnej jest w banerze („← Dział”), więc nie dopisuj go na końcu treści ani w widoku.
 
 ## Prototypy
 - Źródła prototypów są w `.przekazanie\prototypy\` jako samodzielne pliki HTML. Otwórz je w przeglądarce, żeby zobaczyć zachowanie, i czytaj ich kod: logika rysunków jest w `<script>`, a obrazy i krój są wpisane jako data URI.
