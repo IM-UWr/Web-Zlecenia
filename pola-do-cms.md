@@ -503,3 +503,15 @@ Typ w Web-Core: `Portal` i `portalUslug(lang)` w `src/lib/menu.ts` (pole opcjona
 | Repozytorium | Formularz | Pole |
 |---|---|---|
 | Web-Ustawienia | `ustawienia` („Strona główna i kontakt”) | **nowe** `portal` „Portal usług (IM Home)” (object), pod „YouTube”; opis: „Portal usług Instytutu: duża pozycja w menu z hamburgera (pod Aktualnościami) i link w stopce. Puste »Adres« = nie pokazuj.” Pola: `etykieta` „Nazwa”, `etykieta_en` „Nazwa EN”, `adres` „Adres” (np. https://im-math.pl), `opis` „Opis” (podpowiedź po najechaniu na IM Home w menu i w stopce; bez podpisu pod nazwą, decyzja właściciela 11.12), `opis_en` „Opis EN”; wszystkie string. Wartości: IM Home / IM Home / https://im-math.pl / Portal usług Instytutu / Institute services portal. |
+
+## Zlecenie 82 (11.12.2026): strona „Kontakt i dojazd” — drugi telefon Instytutu, karty kontaktu, opisy Treści
+
+Schemat: obiekt `kontakt` w `src/data/ustawienia.json` (Web-Core czyta go bez schematu kolekcji), typ `kontaktInstytutu()` w `src/lib/kontaktInstytutu.mjs`. Pole opcjonalne: brak albo puste = bez drugiego numeru.
+
+| Repozytorium | Formularz | Pole |
+|---|---|---|
+| Web-Ustawienia | `ustawienia` („Strona główna i kontakt”), obiekt `kontakt` „Dane kontaktowe (stopka)” | **nowe** `telefon_2` „Drugi telefon (opcjonalnie)” (string), pod „Telefon”; opis: „Pod pierwszym numerem w wierszu „Telefon” bloku „Kontakt i dojazd” (strona działu Instytut i strona „Kontakt i dojazd”). Stopka pokazuje tylko pierwszy numer. Puste = bez drugiego numeru.” Wartość: +48 71 328 07 17. Obiekt `kontakt` dostał opis: „Stopka każdej strony oraz blok „Kontakt i dojazd” na stronie działu Instytut i na stronie „Kontakt i dojazd”.” |
+| Web-Instytut | `strony`, `body` i `tresc_en` | opis pola dostaje zdania o `:::kontakty{szerokie}` (linia „ze spisu: Imię Nazwisko”, para bez treści ze znacznikiem DO UZUPEŁNIENIA na Podglądzie) i o wstawkach `::kontakt-instytutu` i `::w-sieci` |
+| Web-Instytut | `strony`, `osoby_ze_spisu` | opis dostaje zdanie: „W bloku :::kontakty{szerokie} osoby pokazuje też linia „ze spisu: Imię Nazwisko, Imię Nazwisko” w karcie.” |
+
+Nagłówki `.pages.yml` w Web-Ustawienia i Web-Instytut dostają linię „Zlecenie 82: …”. Web-Nauka i Web-Studia (też mają `strony` z `osoby_ze_spisu`) nie są w tym zleceniu: nowe zapisy działają tam od razu, ale opisy ich pól Treść wymieniają nadal tylko `::kontakt`.
