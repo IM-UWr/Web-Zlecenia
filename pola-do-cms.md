@@ -495,3 +495,11 @@ Schemat: `src/content.config.ts` w Web-Core (kolekcja `strony`, pole `osoby_ze_s
 Zasady: wstawka `::kontakt` działa tylko w Stronach w jawnym Markdownie (PL i `tresc_en`), raz na stronę. Osoba z `pracuje: false` albo pusta lista: na Podglądzie znacznik „nie przypisano osoby — uzupełnij w CMS”, na stronie publicznej pozycja znika (reguła ze zlecenia 42 dla funkcji bieżących). Nagłówek `.pages.yml` dostaje linię „Zlecenie 75: …”. Pozostałe repozytoria treści nie mają jednocześnie kolekcji `strony` i `katalog-pracownikow`, więc pola nie dostały.
 
 Nowy blok jawnego Markdownu bez pola w CMS: `:::kafelek` (jeden wyróżniony kafelek na środku: **Tytuł**, opis, link jako przycisk). Opis w `dok/jawny-markdown.md` w Web-Core; opisy pól Treść w `.pages.yml` o nim nie wspominają.
+
+## Zlecenie 77 (11.12.2026): portal usług IM Home w menu z hamburgera i w stopce
+
+Typ w Web-Core: `Portal` i `portalUslug(lang)` w `src/lib/menu.ts` (pole opcjonalne; brak pola albo pusty adres = bez pozycji w menu i w stopce). Pole jest już w `.pages.yml` (Web-Ustawienia 09425e3; opis pola „Opis” poprawiony w 913e34b).
+
+| Repozytorium | Formularz | Pole |
+|---|---|---|
+| Web-Ustawienia | `ustawienia` („Strona główna i kontakt”) | **nowe** `portal` „Portal usług (IM Home)” (object), pod „YouTube”; opis: „Portal usług Instytutu: duża pozycja w menu z hamburgera (pod Aktualnościami) i link w stopce. Puste »Adres« = nie pokazuj.” Pola: `etykieta` „Nazwa”, `etykieta_en` „Nazwa EN”, `adres` „Adres” (np. https://im-math.pl), `opis` „Opis” (podpowiedź po najechaniu na IM Home w menu i w stopce; bez podpisu pod nazwą, decyzja właściciela 11.12), `opis_en` „Opis EN”; wszystkie string. Wartości: IM Home / IM Home / https://im-math.pl / Portal usług Instytutu / Institute services portal. |
