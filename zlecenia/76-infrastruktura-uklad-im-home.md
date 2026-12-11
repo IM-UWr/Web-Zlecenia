@@ -29,7 +29,7 @@ Masz zgodę właściciela na push na `main` we wszystkich repozytoriach z tego z
   - tryb ciemny: te same zasady co reszta bloków.
 - **Zapis w jawnym Markdownie** (dopasuj do konwencji `:::kontakty`, gdzie `*Rola* **Osoba**`):
 
-  [Fragment z przykładem nie dotarł. Przyjęty zapis, zgodny z opisem niżej i z tekstami makiety:]
+  [Fragment z przykładem nie dotarł. Przyjęty zapis, zgodny z opisem niżej i z tekstami makiety; właściciel potwierdził go po raporcie (Uzupełnienie 1):]
 
   ```markdown
   :::kafelek
@@ -116,3 +116,6 @@ Kolejność sekcji jak w makiecie. Zachowaj nagłówek-komentarz „UKŁAD JAWNY
 - Wpis w `.przekazanie\dziennik.md` w formacie z `zasady.md`.
 - To zlecenie zapisz jako `.przekazanie\zlecenia\76-infrastruktura-uklad-im-home.md` z „WYKONANE” w tytule. Zrób commit i push `.przekazanie`.
 - Na koniec podaj mi: listę commitów (repozytorium + SHA), wyniki testów, odstępstwa od makiety i pytania.
+
+## Uzupełnienie 1 (właściciel, 11.12.2026, po raporcie)
+Na pytanie z raportu „Czy przyjęty zapis :::kafelek jest tym, o który chodziło w przykładzie?” właściciel odpowiedział: „Tak, zostaje”. Zapis z punktu A obowiązuje bez zmian.

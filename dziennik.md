@@ -1880,6 +1880,6 @@ Odstępstwa od zlecenia i makiety, powody:
 - Kolumny kontaktu mają szerokość jak w innych blokach .kontakty (siatka po co najmniej 250 px, przy 948 px trzy ścieżki po ok. 295 px, dwie zajęte); w makiecie dwie pozycje rozciągają się na całą szerokość. Nie zmieniałem wspólnego stylu .kontakty.
 - „Usługi” w im-home stoją po „Logowaniu”, jak w zleceniu (kolejność sekcji z punktu C).
 Pytania do użytkownika:
-1. Przykład zapisu z punktu A nie dotarł — czy przyjęty zapis (wyżej) jest tym, o który chodziło? Jeśli przykład był inny, poprawię blok i stronę.
+1. Przykład zapisu z punktu A nie dotarł — czy przyjęty zapis (wyżej) jest tym, o który chodziło? Jeśli przykład był inny, poprawię blok i stronę. Odpowiedź właściciela (11.12.2026, po raporcie): „Tak, zostaje” — zapis bez zmian (zlecenia/76-infrastruktura-uklad-im-home.md, Uzupełnienie 1).
 2. Czy `opis` (meta description) strony działu ma zostać z IM Home (odstępstwo 1), czy wrócić do wersji z LabGate?
 3. Z poprzednich wpisów zostają pytania DO POTWIERDZENIA w im-home: aplikacja TOTP i pierwsze logowanie, sposób przekazania loginu studentom, dostęp do Liczydła i FileBrowsera.
