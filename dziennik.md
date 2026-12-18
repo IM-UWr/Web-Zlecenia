@@ -2054,3 +2054,25 @@ Kryteria odbioru (porównanie z Astro 5.18.2 na tych samych treściach):
 - Testy: `astro check` 0 błędów, `test:jawne` 123/123, `test-jawny-markdown-ui.mjs` OK, `test_adresy_plikow.py` OK. Spełnione.
 Odstępstwa i powody: `pobierz_tresci.py --lokalnie` uruchomiony w czystych klonach w chmurze, tak jak w CI (lokalnej nakładki do nadpisania tam nie było). Gałąź robocza wypchnięta na GitHuba, bo właściciel o to poprosił.
 Pytania do użytkownika: w raporcie (akceptacja punktów 1 i 4, czyszczenie spacji z punktu 5, scalenie z `main` i usunięcie gałęzi).
+
+## 83-bledy-skladni — 2026-12-18 12:35
+Status: zrobione, wypchnięte. Prośba z rozmowy claude.ai (zapis: `zlecenia/83-bledy-skladni.md`). Praca w chmurze (Claude), na świeżych klonach.
+Przyczyna awarii 18.12: samotne `:::` w Web-Studia `zajecia.md` (zapis z CMS 7:46) — od 7:47 do 11:48 nie przeszła żadna budowa, adnotacja bez pliku. Naprawa treści: Web-Studia 38855c0 (też sklejony rozbity link do starych zasad lektoratów).
+Commity: Web-Core 0cfdefe, Web-Podglad 6fa5c7e.
+Zmienione pliki: Web-Core: `skrypty/sprawdz_skladnie.mjs` (nowy), `skrypty/test_bledy_budowy.py` (nowy), `skrypty/bledy_budowy.py`, `src/plugins/remark-jawne-bloki.mjs`, `src/plugins/jawne-bloki.test.mjs`, `src/lib/markdown.ts`, `src/lib/stanBudowy/klient.js`, `src/lib/stanBudowy/styl.css`, `src/lib/stanBudowy/test-stany.json`, `src/styles/global.css`, `.github/actions/budowa-strony/action.yml`, `README.md`. Web-Podglad: `.github/workflows/podglad.yml`.
+Jak działa:
+1. `sprawdz_skladnie.mjs` (po `npm ci`): znaczniki bloków w Treści, `tresc_en`, `dalej`, `dalej_en` wpisów z `format_tresci: jawne` i „Warto wiedzieć”; reguły z `bledyZnacznikow()` w `remark-jawne-bloki.mjs` (wtyczka używa tej samej funkcji). Wynik `.tresci/bledy-skladni.json`. Strona publiczna: `--zatrzymaj` (błąd we wpisie opublikowanym kończy przebieg od razu; szkic tylko ostrzega). Podgląd: bez zatrzymywania.
+2. `markdown.ts`: błąd renderowania zapisany w `.tresci/bledy-renderu.jsonl` (komunikat, linia, fragment, niepuste linie wokół); `bledy_budowy.py` szuka po nich pliku i pola w kopiach repozytoriów treści. Adnotacja „Błąd składni”: repozytorium › formularz › plik › pole, linia: komunikat „fragment” › adres CMS.
+3. Plakietka: `/podglad/bledy-skladni.json` (krok „Błędy składni dla redaktorów” w `podglad.yml`) → czerwony pasek na każdej stronie z „Popraw w CMS”, plakietka „Błąd składni”, „Zwiń” jak przy błędzie budowy. Nieudana budowa z adnotacją „Błąd składni”: tytuł „Błąd składni w treści — kompilacja wstrzymana, pokazujemy wersję z …”.
+5. Podgląd (`PODGLAD=1`): linia z błędem → ramka `.blad-skladni` w treści (do 5 poprawek jednej treści; błąd bez linii: ramka na początku i tekst bez bloków). Strona publiczna i budowa lokalna: błąd zatrzymuje jak dotąd.
+Przy okazji: parser `.pages.yml` w `bledy_budowy.py` znał tylko układ sprzed Pages CMS 3 (wpisy od pierwszej kolumny), więc od zlecenia 72 „Błąd treści” nie miał formularza ani linku do CMS. Teraz zna listę `content:` (test w `test_bledy_budowy.py`).
+Kryteria odbioru:
+- Kontrola na treściach sprzed naprawy: 1 błąd, `zajecia.md:902` (Treść, linia 231), z `--zatrzymaj` kod 1. Na wszystkich treściach z main (1803 pliki .md): 0 błędów. Spełnione.
+- Budowa Podglądu na treściach z błędem: sukces; ramka tylko na /studia/zajecia w miejscu `:::`; pasek na każdej stronie (PL, EN, 1440 i 390 px), link „Popraw w CMS” do formularza wpisu, „Zwiń” i ponowne rozwinięcie z plakietki, bez błędów w konsoli (Chrome). Spełnione.
+- Budowa strony publicznej na tych treściach: kontrola kończy przebieg (kod 1); sama budowa też się zatrzymuje, a adnotacja ma repozytorium, formularz, plik, pole, linię, fragment i link. Spełnione.
+- Strona publiczna bez zmian: budowa kodem sprzed i po zmianie na tych samych treściach — 7782 pliki, 0 różnic poza losowymi `uid` wysp, znacznikami czasu i nazwą pliku CSS (nowa reguła `.blad-skladni`). Spełnione.
+- Plakietka: stany testowe ok, blad, nowa, w-toku, limit jak dotąd; z `&skladnia=1` pasek błędów składni (też razem z nieudaną budową). Spełnione.
+- Testy: `test:jawne` 126/126 (3 nowe), `test_bledy_budowy.py` 4/4 (nowy), `test_adresy_plikow.py` OK, `astro check` 0 błędów. Po pushu Podgląd i strona na serwer zbudowane, kontrola „bez błędów”, `bledy-skladni.json` na Podglądzie. Spełnione.
+- `test-jawny-markdown-ui.mjs` na budowie strony publicznej kończy się „zajecia/pierwszy-rok-siad empty” — tak samo na kodzie sprzed zmiany (105ee33), więc nie dotyczy tego zlecenia.
+Odstępstwa i powody: `pobierz_tresci.py --lokalnie` uruchomiony w czystych kopiach w chmurze, jak w CI (lokalnej nakładki do nadpisania tam nie było). Kontrola pomija przy `--zatrzymaj` tylko wpisy z „opublikowany: false”; wpis opublikowany pod stroną-szkicem też zatrzyma stronę publiczną, choć budowa by go pominęła (i tak trzeba go poprawić). Ściągawka edytora (PDF) bez zmian.
+Pytania do użytkownika: brak.
