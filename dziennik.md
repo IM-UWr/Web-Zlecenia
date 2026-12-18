@@ -2076,3 +2076,11 @@ Kryteria odbioru:
 - `test-jawny-markdown-ui.mjs` na budowie strony publicznej kończy się „zajecia/pierwszy-rok-siad empty” — tak samo na kodzie sprzed zmiany (105ee33), więc nie dotyczy tego zlecenia.
 Odstępstwa i powody: `pobierz_tresci.py --lokalnie` uruchomiony w czystych kopiach w chmurze, jak w CI (lokalnej nakładki do nadpisania tam nie było). Kontrola pomija przy `--zatrzymaj` tylko wpisy z „opublikowany: false”; wpis opublikowany pod stroną-szkicem też zatrzyma stronę publiczną, choć budowa by go pominęła (i tak trzeba go poprawić). Ściągawka edytora (PDF) bez zmian.
 Pytania do użytkownika: brak.
+
+## 83-bledy-skladni, uzupełnienie: ściągawka i Mapa CMS — 2026-12-18 13:10
+Status: zrobione, wypchnięte (prośba właściciela).
+Commit: Web-Core c816680.
+Zmienione pliki: `dok/sciagawka-edytora.md` (sekcja „Błąd składni: czerwony pasek na Podglądzie”), `dok/dla-redaktorow/mapa-cms.html` (zdanie w „Pułapkach”, stan na 18 grudnia 2026), `skrypty/pdf-dla-redaktorow.mjs` (zmienna BROWSER_EXECUTABLE), `public/dla-redaktorow/Mapa-CMS-IM-UWr.pdf`, `public/dla-redaktorow/Sciagawka-edytora-IM-UWr.pdf`.
+Kryteria odbioru: Mapa CMS 2 strony, ściągawka 10 stron (skrypt: OK); zrzuty stron przed i po zmianie — ten sam układ. Spełnione.
+Odstępstwa i powody: PDF-y zrobione w chmurze Chrome'em (bez Edge i Segoe UI). Za Segoe UI tymczasowo stał metrycznie zgodny Selawik (otwarta czcionka Microsoftu), a cudzysłowy z czcionki zastępczej (Selawik źle je stawia), więc układ jest jak dotąd; kod w ramkach: DejaVu Sans Mono zamiast Consolas. Podmiana czcionek była tylko w kopii skryptu na czas generowania, w repozytorium jej nie ma. Następne `node skrypty/pdf-dla-redaktorow.mjs` na Windows da znowu Segoe UI.
+Pytania do użytkownika: brak.
